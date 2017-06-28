@@ -1,0 +1,32 @@
+## 要求仕様
+使い物にならないですが、どうせ勉強するならということでレビュー時間計算するアプリを作ることにしました。
+* プロダクト(製品)に対してプロジェクト管理ソフトのプロジェクトが１つ
+* プロジェクトに対して複数案件が存在する。
+* 案件ごとに月間レビュー時間を確認できる。
+* 結果をCSVでダウンロードできる。
+
+## 開発要件
+* ASP.NET Core
+* Entity Framework Core
+* SQL Server
+  * モデルクラス(ドメイン)からCode FirstするにはMS製品を使うしなさそう。
+
+## 開発環境
+* Windows10
+* Visual Studio Community 2017
+  * IIS 10.0 Express
+  * SQL Server 2016 LocalDB
+> IISとLocalDBはVSといっしょにインストールできた。
+
+
+## 実行環境
+### Linux
+* CentOS7.2
+* .NET Core 1.1
+* SQL Server 2017 on Linux
+
+### Windows
+* Windows10 Pro
+* IIS 10.0
+* SQL Server 2016 Express
+> VSでビルドする。
