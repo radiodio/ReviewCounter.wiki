@@ -17,6 +17,7 @@
 
 ## 開発環境
 * Windows10
+* .NET Core 1.1
 * Visual Studio Community 2017
   * IIS 10.0 Express
   * SQL Server 2016 LocalDB
@@ -32,5 +33,6 @@
 ### Windows
 * Windows10 Pro
 * IIS 10.0
+  * .NET Core Windows Server Hosting
 * SQL Server 2016 Express
 > VSでビルドする。
